@@ -1,0 +1,1 @@
+The ggraph mathematics parser is based on a heavily modified shunting yard algorithm.
