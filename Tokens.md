@@ -1,5 +1,5 @@
 ```
-AfterLexer:
+Lexemes:
 * NumLit
 * Name
 * Plus
@@ -12,7 +12,7 @@ AfterLexer:
 * Comma
 * Eq
 
-AfterParser:
+Tokens:
 * NumLit // Pushes a number to the stack
 * Var    // Looks up a variable and pushes its value to the stack
 * Add
